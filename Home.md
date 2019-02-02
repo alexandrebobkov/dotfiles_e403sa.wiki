@@ -1,4 +1,4 @@
 # INSTALLATION
 ## Configuration
-/boot 512MB
+/boot 512MB \\
 / 16GB
