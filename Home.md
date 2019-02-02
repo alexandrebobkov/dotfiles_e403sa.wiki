@@ -29,3 +29,5 @@
 16GB / ext4
 
 ## Installed Programs
+` sudo zsh`  
+
