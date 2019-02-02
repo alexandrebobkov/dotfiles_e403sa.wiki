@@ -6,6 +6,8 @@
 `# arch-chroot /mnt`  
 `# ln -sf /usr/share/zoneinfo/America/Toronto /etc/localtime`  
 `# hwclock --systohc`  
+`# nano /etc/locale.gen`  
+`# locale-gen`   
 
 ## Configuration
 512MB /boot fat32  
