@@ -10,6 +10,9 @@
 `# locale-gen`   
 `# nano /etc/hostname`  
 `# mkinitcpio -p linux`  
+`# passwd`  
+`# umount /dev/sda1 /dev/sda2`  
+`# reboot`  
 
 ## Configuration
 512MB /boot fat32  
