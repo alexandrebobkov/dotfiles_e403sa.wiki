@@ -1,4 +1,4 @@
 # INSTALLATION
 ## Configuration
-512MB /boot  
-16GB /
+512MB /boot fat32  
+16GB / ext4
