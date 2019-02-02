@@ -29,5 +29,5 @@
 16GB / ext4
 
 ## Installed Programs
-` sudo zsh`  
+` sudo zsh git neofetch nginx`  
 
