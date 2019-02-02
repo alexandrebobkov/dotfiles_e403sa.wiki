@@ -1,5 +1,8 @@
 # INSTALLATION
-## Barebones
+## Partitioning
+512MB /boot fat32  
+16GB / ext4
+### 0. Barebones
 `# mount /dev/sda2 /mnt`  
 `# mkdir /mnt/boot`  
 `# mount /dev/sda1 /mnt/boot`  
@@ -20,14 +23,13 @@
 `# umount /dev/sda1 /dev/sda2`  
 `# reboot`  
 
+### 0.1. Foundation
 `# systemctl enable dhcpcd`  
 `# useradd -m -G users e403sa`  
-`# passwd e403sa`  
+`# passwd e403sa`
 
-## Configuration
-512MB /boot fat32  
-16GB / ext4
+### 1. GUI  
 
 ## Installed Programs
-` sudo zsh git neofetch nginx`  
+` sudo zsh git neofetch nginx i3-gaps xorg`  
 
