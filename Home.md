@@ -8,6 +8,8 @@
 `# hwclock --systohc`  
 `# nano /etc/locale.gen`  
 `# locale-gen`   
+`# nano /etc/hostname`  
+`# mkinitcpio -p linux`  
 
 ## Configuration
 512MB /boot fat32  
