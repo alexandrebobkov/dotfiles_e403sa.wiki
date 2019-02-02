@@ -3,8 +3,8 @@
 `# mount /dev/sda2 /mnt`  
 `# mkdir /mnt/boot`  
 `# mount /dev/sda1 /mnt/boot`  
-`# genfstab -U /mnt >> /mnt/etc/fstab`  
 `# pacstrap /mnt base`   
+`# genfstab -U /mnt >> /mnt/etc/fstab`  
 `# arch-chroot /mnt`  
 `# ln -sf /usr/share/zoneinfo/America/Toronto /etc/localtime`  
 `# hwclock --systohc`  
@@ -13,11 +13,16 @@
 `# nano /etc/hostname`  
 `# mkinitcpio -p linux`  
 `# pacman -S grub`  
-`# 
+`# grub-install /dev/sda`  
+`# grub-mkconfig -o /boot/grub/grub.cfg`  
 `# passwd`  
 `# exit`  
 `# umount /dev/sda1 /dev/sda2`  
 `# reboot`  
+
+`# systemctl enable dhcpcd`  
+`# useradd -m -G users e403sa`  
+`# passwd e403sa`  
 
 ## Configuration
 512MB /boot fat32  
