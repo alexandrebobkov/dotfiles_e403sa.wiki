@@ -2,7 +2,7 @@
 ## Partitioning
 512MB /boot fat32  
 16GB / ext4
-### 0. Barebones
+## 0. Barebones
 `# mount /dev/sda2 /mnt`  
 `# mkdir /mnt/boot`  
 `# mount /dev/sda1 /mnt/boot`  
@@ -28,7 +28,7 @@
 `# useradd -m -G users e403sa`  
 `# passwd e403sa`
 
-### 1. GUI  
+## 1. GUI  
 
 ## Installed Programs
 ` sudo zsh git neofetch nginx i3-gaps xorg`  
