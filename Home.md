@@ -12,6 +12,7 @@
 `# nano /etc/hostname`  
 `# mkinitcpio -p linux`  
 `# passwd`  
+`# exit`  
 `# umount /dev/sda1 /dev/sda2`  
 `# reboot`  
 
