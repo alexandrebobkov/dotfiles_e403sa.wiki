@@ -31,6 +31,8 @@
 `# pacman -S virtualbox-guest-utils`  
 `# EDITOR=nano visudo`  
 `# %wheel ALL=(ALL) ALL`  
+`# pacman -S --needed base-devel`  
+
 
 
 ## 1. GUI  
