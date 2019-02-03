@@ -27,6 +27,11 @@
 `# systemctl enable dhcpcd`  
 `# useradd -m -G users e403sa`  
 `# passwd e403sa`
+`# pacman -S i3-gaps pulseaudio pulseaudio-alsa xorg xorg-xinit xorg-server xfce4 lightdm lightdm-gtk-greeter`  
+`# pacman -S virtualbox-guest-utils`  
+`# EDITOR=nano visudo`  
+`# %wheel ALL=(ALL) ALL`  
+
 
 ## 1. GUI  
 * i3-gaps
