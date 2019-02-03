@@ -29,8 +29,22 @@
 `# passwd e403sa`
 
 ## 1. GUI  
-### 1.1 i3-gaps
+* i3-gaps
+* polybar
+* feh
+* compton
+* zsh
+* nano
+* neofetch
+* rofi
 ## 2. PROGRAMS
+* mocp
+* ncmpcpp
+* git
+* sublime-text-3
+* conky
+* glances
+* taskwarrior
 
 ## Installed Programs
 ` sudo zsh git neofetch nginx i3-gaps xorg`  
