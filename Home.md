@@ -51,6 +51,7 @@
 * nano
 * neofetch
 * rofi
+* xfce4-terminal font: DEC Terminal Regular, 10pt
 ## 2. PROGRAMS
 * mocp
 * ncmpcpp
