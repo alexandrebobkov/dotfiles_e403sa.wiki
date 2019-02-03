@@ -32,10 +32,18 @@
 `# EDITOR=nano visudo`  
 `# %wheel ALL=(ALL) ALL`  
 `# pacman -S --needed base-devel`  
+`# su e403sa`  
+`$ zsh`  
+`$ autoload -Uz zsh-newuser-install`  
+`$ zsh-newuser-install -f`  
+
 
 
 
 ## 1. GUI  
+`$ mkdir ~/git`  
+`$ git clone https://githb.com/alexandrebobkov/dotfiles_e403sa.git`  
+
 * i3-gaps
 * polybar
 * feh
