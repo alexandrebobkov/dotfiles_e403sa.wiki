@@ -36,6 +36,7 @@
 `$ zsh`  
 `$ autoload -Uz zsh-newuser-install`  
 `$ zsh-newuser-install -f`  
+`$ chsh zsh -s /bin/zsh`  
 
 
 
