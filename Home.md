@@ -60,6 +60,9 @@
 * conky
 * glances
 * taskwarrior
+* chromium
+* thunderbird
+* libreoffice (stable)
 
 ## Installed Programs
 ` sudo zsh git neofetch nginx i3-gaps xorg`  
