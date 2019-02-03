@@ -29,6 +29,8 @@
 `# passwd e403sa`
 
 ## 1. GUI  
+### 1.1 i3-gaps
+## 2. PROGRAMS
 
 ## Installed Programs
 ` sudo zsh git neofetch nginx i3-gaps xorg`  
