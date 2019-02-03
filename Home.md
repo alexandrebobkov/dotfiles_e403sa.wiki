@@ -38,12 +38,10 @@
 `$ zsh-newuser-install -f`  
 `$ chsh zsh -s /bin/zsh`  
 
-
-
-
 ## 1. GUI  
 `$ mkdir ~/git`  
 `$ git clone https://githb.com/alexandrebobkov/dotfiles_e403sa.git`  
+`$ sudo pacman -S feh`  
 
 * i3-gaps
 * polybar
